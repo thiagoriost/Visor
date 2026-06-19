@@ -1,0 +1,22 @@
+{
+  "name": "consultaAvanzadaAlfanumerica",
+  "label": "Consulta Avanzada Alfanumérica",
+  "type": "widget",
+  "version": "1.19.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "exbVersion": "1.19.0",
+  "author": "IGAC <rigorios8103@gmail.com>",
+  "description": "Widget para realizar consultas avanzadas alfanuméricas en el mapa. Permite ingresar criterios de búsqueda y visualizar los resultados en el mapa. Empleado en SigQuindio 2026.",
+  "copyright": "Instituto Geográfico Agustín Codazzi (IGAC)",
+  "license": "",
+  "properties": {},
+  "translatedLocales": [
+    "es"
+  ],
+  "defaultSize": {
+    "width": 800,
+    "height": 500
+  }
+}

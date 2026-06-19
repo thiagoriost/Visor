@@ -1,0 +1,21 @@
+{
+  "name": "ConsultaCatastral",
+  "label": "Consulta Catastral",
+  "type": "widget",
+  "version": "1.0.1",
+  "exbVersion": "1.19.0",
+  "author": "CNTI",
+  "description": "Consulta predial por municipio",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "useDataSources": true,
+  "useMapWidget": true,
+  "hasSetting": true,
+  "defaultConfig": {},
+  "supportMapWidget": true,
+  "properties": {
+    "supportStyle": true,
+    "supportSizing": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "consulta_simple2",
+  "label": "Consulta Simple 2",
+  "type": "widget",
+  "version": "1.14.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "exbVersion": "1.14.0",
+  "author": "https://github.com/rigoriosh",
+  "description": "Consulta simple sobre una capa seleccionada",
+  "copyright": "",
+  "license": "",
+  "properties": {},
+  "translatedLocales": [
+    "en",
+    "es"
+  ],
+  "defaultSize": {
+    "width": 503,
+    "height": 424
+  },
+  "size": {
+    "width": 503,
+    "height": 424
+  }
+}

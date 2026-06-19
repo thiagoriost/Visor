@@ -1,0 +1,23 @@
+{
+  "name": "consulta-salud",
+  "label": "Consulta Salud",
+  "type": "widget",
+  "version": "1.19.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "exbVersion": "1.19.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "Consulta salud para sig-quindio",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {},
+  "translatedLocales": [
+    "en",
+    "es"
+  ],
+  "defaultSize": {
+    "width": 400,
+    "height": 300
+  }
+}

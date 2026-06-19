@@ -1,0 +1,22 @@
+{
+  "name": "Buffer",
+  "label": "Buffer",
+  "type": "widget",
+  "version": "1.19.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "exbVersion": "1.19.0",
+  "author": "IGAC",
+  "description": "Widget para dibujar geometria y generar buffer sobre el mapa",
+  "copyright": "Instituto Geografico Agustin Codazzi (IGAC)",
+  "license": "",
+  "properties": {},
+  "translatedLocales": [
+    "es"
+  ],
+  "defaultSize": {
+    "width": 320,
+    "height": 360
+  }
+}
