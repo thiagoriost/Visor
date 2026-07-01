@@ -1947,7 +1947,8 @@
       "id": "widget_108",
       "useMapWidgetIds": [
         "widget_23"
-      ]
+      ],
+      "label": "Buffer Sig Quindio"
     },
     "widget_109": {
       "uri": "widgets/consulta-salud/",
@@ -2779,7 +2780,7 @@
       "home": []
     }
   ],
-  "timestamp": 1780676516957,
+  "timestamp": 1782919328090,
   "header": {
     "layout": {
       "LARGE": "layout_58"
@@ -2789,7 +2790,18 @@
     }
   },
   "attributes": {
-    "portalUrl": "https://pruebassig.igac.gov.co/portal"
+    "portalUrl": "https://pruebassig.igac.gov.co/portal",
+    "favicon": {
+      "svg": "${appResourceUrl}/images/icon_picker_in_setting/1782919324497.png",
+      "properties": {
+        "filename": "1782919324497.png",
+        "originalName": "mapaQuindioLogo-removebg-preview (1).png",
+        "path": "${appResourceUrl}/images/icon_picker_in_setting/1782919324497.png",
+        "inlineSvg": false,
+        "isUploaded": true,
+        "color": "var(--ref-palette-neutral-1100)"
+      }
+    }
   },
   "sharedThemeVariables": null,
   "customTheme": {

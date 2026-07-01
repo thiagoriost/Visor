@@ -488,5 +488,35 @@
       "isUploaded": true,
       "inlineSvg": false
     }
+  },
+  "1782919054606.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1782919054606.png",
+    "properties": {
+      "filename": "1782919054606.png",
+      "originalName": "mapaQuindioLogo.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1782919054606.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1782919104077.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1782919104077.png",
+    "properties": {
+      "filename": "1782919104077.png",
+      "originalName": "Buffer.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1782919104077.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1782919324497.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1782919324497.png",
+    "properties": {
+      "filename": "1782919324497.png",
+      "originalName": "mapaQuindioLogo-removebg-preview (1).png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1782919324497.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
   }
 }
