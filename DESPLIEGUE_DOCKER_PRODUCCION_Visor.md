@@ -5,7 +5,7 @@ Esta guia describe, paso a paso, como empaquetar y desplegar esta aplicacion en 
 ## 1) Alcance y consideraciones de esta app
 
 - La app es estatica (archivos HTML/JS/CSS/assets).
-- El archivo `index.html` usa `base href="./cdn/32/"`.
+- El archivo `index.html` usa `base href="./cdn/32/"`. // este numero 32 se debe mantener, en las nuevas plantillas que se descarguen dese exb se debe modificar
 - La configuracion actual en `web.config` (IIS) define:
   - Tipos MIME para extensiones como `.json`, `.wasm`, `.woff2`, etc.
   - Cache corta para `index.html` (1 minuto).

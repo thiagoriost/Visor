@@ -7,14 +7,13 @@
     "jimu-arcgis"
   ],
   "exbVersion": "1.19.0",
-  "author": "https://github.com/rigoriosh",
+  "author": "rigorios8103@gmail.com",
   "description": "Tabla de contenido del visor",
   "copyright": "",
   "license": "",
   "properties": {},
   "translatedLocales": [
-    "en",
-    "es"
+    "en"
   ],
   "defaultSize": {
     "width": 350,

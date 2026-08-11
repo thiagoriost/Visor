@@ -7,14 +7,13 @@
     "jimu-arcgis"
   ],
   "exbVersion": "1.14.0",
-  "author": "rigoriosh@gmail.com",
+  "author": "rigorios8103@gmail.com",
   "description": "Realiza una consulta con especificaiones avanzadas sobre las tematicas de la tabla de contenido",
   "copyright": "",
   "license": "",
   "properties": {},
   "translatedLocales": [
-    "en",
-    "es"
+    "en"
   ],
   "defaultSize": {
     "width": 800,

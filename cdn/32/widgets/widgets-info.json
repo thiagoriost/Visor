@@ -11822,92 +11822,24 @@
     "group": 2
   },
   {
-    "name": "consulta_simple",
+    "name": "barChart2026",
     "manifest": {
-      "name": "consulta_simple",
-      "label": "Consulta Simple",
+      "name": "barChart2026",
+      "label": "BarChart2026",
       "type": "widget",
-      "version": "1.14.0",
+      "version": "1.19.0",
+      "exbVersion": "1.19.0",
       "dependency": [
         "jimu-arcgis"
       ],
-      "exbVersion": "1.14.0",
-      "author": "https://github.com/rigoriosh",
-      "description": "Consulta simple sobre una capa seleccionada",
+      "author": "rigorios8103@gmail.com",
+      "description": "A widget to display bar charts using the Chart.js library.",
+      "icon": "fa fa-bar-chart",
       "copyright": "",
-      "license": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 503,
-        "height": 424
-      },
-      "size": {
-        "width": 503,
-        "height": 424
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/consulta_simple/",
-    "icon": "widgets/consulta_simple/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "consulta-avanzada",
-    "manifest": {
-      "name": "consulta-avanzada",
-      "label": "Consulta Avanzada",
-      "type": "widget",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "Realiza una consulta con especificaiones avanzadas sobre las tematicas de la tabla de contenido",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 800,
-        "height": 1500
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/consulta-avanzada/",
-    "icon": "widgets/consulta-avanzada/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "spacial-select",
-    "manifest": {
-      "name": "spacial-select",
-      "label": "Selección Espacial",
-      "type": "Select",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "A hello world starter widget",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -11916,136 +11848,8 @@
     },
     "i18nLabel": {},
     "i18nDescription": {},
-    "uri": "widgets/spacial-select/",
-    "icon": "widgets/spacial-select/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "mini-map",
-    "manifest": {
-      "name": "mini-map",
-      "label": "Mapa de localización",
-      "type": "OverView",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "A hello world starter OverView",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 800,
-        "height": 500
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/mini-map/",
-    "icon": "widgets/mini-map/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "tablaDeContenido",
-    "manifest": {
-      "name": "tablaDeContenido",
-      "label": "Tabla de contenido",
-      "type": "widget",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "https://github.com/rigoriosh",
-      "description": "Tabla de contenido del visor",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 350,
-        "height": 600
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/tablaDeContenido/",
-    "icon": "widgets/tablaDeContenido/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "filtrosIndicadores",
-    "manifest": {
-      "name": "filtrosIndicadores",
-      "label": "Filtros Indicadores",
-      "type": "widget",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "A hello world filtrosIndicadores widget",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 800,
-        "height": 500
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/filtrosIndicadores/",
-    "icon": "widgets/filtrosIndicadores/icon.svg",
-    "order": 700,
-    "group": 7
-  },
-  {
-    "name": "indicadores",
-    "manifest": {
-      "name": "indicadores",
-      "label": "Indicadores",
-      "type": "widget",
-      "version": "1.14.0",
-      "dependency": [
-        "jimu-arcgis"
-      ],
-      "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "widget base para la creación de indicadores",
-      "copyright": "",
-      "license": "",
-      "properties": {},
-      "translatedLocales": [
-        "en",
-        "es"
-      ],
-      "defaultSize": {
-        "width": 800,
-        "height": 1500
-      }
-    },
-    "i18nLabel": {},
-    "i18nDescription": {},
-    "uri": "widgets/indicadores/",
-    "icon": "widgets/indicadores/icon.svg",
+    "uri": "widgets/barChart2026/",
+    "icon": "widgets/barChart2026/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -12095,7 +11899,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 320,
@@ -12120,14 +11924,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
+      "author": "rigorios8103@gmail.com",
       "description": "Realiza una consulta con especificaiones avanzadas sobre las tematicas de la tabla de contenido",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12158,8 +11961,7 @@
       "license": "http://www.apache.org/licenses/LICENSE-2.0",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 400,
@@ -12216,8 +12018,7 @@
       "license": "http://www.apache.org/licenses/LICENSE-2.0",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 400,
@@ -12248,7 +12049,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12318,7 +12119,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12377,7 +12178,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12408,7 +12209,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12439,7 +12240,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12464,14 +12265,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.14.0",
-      "author": "https://github.com/rigoriosh",
+      "author": "rigorios8103@gmail.com",
       "description": "Consulta simple sobre una capa seleccionada",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 503,
@@ -12506,7 +12306,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12561,14 +12361,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
-      "description": "A hello world filtrosIndicadores widget",
+      "author": "rigorios8103@gmail.com",
+      "description": "widget utilizado en SNFE",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12593,14 +12392,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
+      "author": "rigorios8103@gmail.com",
       "description": "widget base para la creación de indicadores",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12631,7 +12429,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12653,7 +12451,7 @@
       "type": "widget",
       "version": "1.14.0",
       "exbVersion": "1.14.0",
-      "author": "rigoriosh@gmail.com",
+      "author": "rigorios8103@gmail.com",
       "description": "A hello world starter OverView",
       "copyright": "",
       "license": "http://www.apache.org/licenses/LICENSE-2.0",
@@ -12715,14 +12513,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.14.0",
-      "author": "https://github.com/rigoriosh",
+      "author": "rigorios8103@gmail.com",
       "description": "Salida gráfica de mapas",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 503,
@@ -12748,7 +12545,7 @@
       "type": "widget",
       "version": "1.14.0",
       "exbVersion": "1.14.0",
-      "author": "https://github.com/rigoriosh",
+      "author": "rigorios8103@gmail.com",
       "description": "Salida gráfica de mapas",
       "copyright": "",
       "license": "http://www.apache.org/licenses/LICENSE-2.0",
@@ -12770,6 +12567,34 @@
     "i18nDescription": {},
     "uri": "widgets/printCliente/",
     "icon": "widgets/printCliente/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "searchSIEC2026",
+    "manifest": {
+      "name": "searchSIEC2026",
+      "label": "BusquedaFirmas2026",
+      "type": "widget",
+      "version": "1.19.0",
+      "exbVersion": "1.19.0",
+      "author": "IGAC",
+      "description": "Búsqueda de firmas espectrales",
+      "copyright": "2025",
+      "license": "",
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 311,
+        "height": 506
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/searchSIEC2026/",
+    "icon": "widgets/searchSIEC2026/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -12820,7 +12645,7 @@
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 800,
@@ -12831,6 +12656,37 @@
     "i18nDescription": {},
     "uri": "widgets/simple_2/",
     "icon": "widgets/simple_2/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "spacialSelect2",
+    "manifest": {
+      "name": "spacialSelect2",
+      "label": "Seleccion Espacial 2",
+      "type": "widget",
+      "version": "1.14.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "exbVersion": "1.14.0",
+      "author": "rigorios8103@gmail.com",
+      "description": "A hello world starter widget",
+      "copyright": "",
+      "license": "",
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/spacialSelect2/",
+    "icon": "widgets/spacialSelect2/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -12902,14 +12758,13 @@
         "jimu-arcgis"
       ],
       "exbVersion": "1.19.0",
-      "author": "https://github.com/rigoriosh",
+      "author": "rigorios8103@gmail.com",
       "description": "Tabla de contenido del visor",
       "copyright": "",
       "license": "",
       "properties": {},
       "translatedLocales": [
-        "en",
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 350,
@@ -12920,6 +12775,67 @@
     "i18nDescription": {},
     "uri": "widgets/tablaDeContenido2/",
     "icon": "widgets/tablaDeContenido2/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "tablaResultados",
+    "manifest": {
+      "name": "tablaResultados",
+      "label": "Tabla Resultados",
+      "useMapWidgetIds": true,
+      "supportMapWidget": true,
+      "type": "widget",
+      "version": "1.14.0",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "exbVersion": "1.14.0",
+      "author": "rigorios8103@gmail.com",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/tablaResultados/",
+    "icon": "widgets/tablaResultados/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "tablaResultadosBNFE2026",
+    "manifest": {
+      "name": "tablaResultadosBNFE2026",
+      "label": "tablaResultadosBNFE2026",
+      "type": "widget",
+      "version": "1.19.0",
+      "exbVersion": "1.19.0",
+      "author": "rigorios8103@gmail.com",
+      "description": "This is a barebones, simple widget. It includes an example of how to use the config file, and it includes a placeholder SVG icon. It intentionally does not include the following so you can use this to start from scratch: i18n translations, a Settings panel, unit tests. See the documentation for more information on how to implement these features.",
+      "copyright": "",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 800,
+        "height": 500
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/tablaResultadosBNFE2026/",
+    "icon": "widgets/tablaResultadosBNFE2026/icon.svg",
     "order": 700,
     "group": 7
   },
@@ -12970,7 +12886,7 @@
       "license": "http://www.apache.org/licenses/LICENSE-2.0",
       "properties": {},
       "translatedLocales": [
-        "es"
+        "en"
       ],
       "defaultSize": {
         "width": 320,
