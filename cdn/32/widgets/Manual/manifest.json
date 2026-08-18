@@ -1,0 +1,19 @@
+{
+  "name": "Manual",
+  "label": "Manual",
+  "type": "widget",
+  "version": "1.19.0",
+  "exbVersion": "1.19.0",
+  "author": "IGAC - rigorios8103@gmail.com",
+  "description": "Boton flotante para abrir el manual de usuario segun visor activo.",
+  "copyright": "",
+  "license": "",
+  "properties": {},
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 40,
+    "height": 40
+  }
+}
